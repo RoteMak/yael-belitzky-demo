@@ -18,6 +18,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700&family=Heebo:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="legal.css" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%231F5456'/%3E%3Cpath d='M32 52C18 44 14 32 20 20c10 2 16 10 12 32z' fill='%23FBF9F5'/%3E%3Cpath d='M32 52c14-8 18-20 12-32-8 4-12 14-12 32z' fill='%23B86F52'/%3E%3C/svg%3E" />
 </head>
 <body>
   <!-- Header -->
@@ -725,5 +727,13 @@
   </div>
 
   <script src="app.js" defer></script>
+  <!-- ===== Legal (accessibility statement + privacy policy) & Google Analytics 4 ===== -->
+  <script>
+    // GA4 plug-and-play: leave ga4MeasurementId empty ('') to keep analytics fully OFF.
+    // To enable Google Analytics, insert the client's Measurement ID, e.g. 'G-XXXXXXXXXX'.
+    window.SITE_ANALYTICS = { ga4MeasurementId: '' };
+    window.SITE_LEGAL = { key: 'yael-belitzky', name: 'יעל בליצקי פיזיותרפיה', shortName: 'יעל', address: 'חיה פינשטיין 11, פתח תקווה', phone: '050-300-3623', tel: '0503003623', wa: '972503003623', email: 'belyael@gmail.com', centerFooter: true };
+  </script>
+  <script src="legal.js" defer></script>
 </body>
 </html>

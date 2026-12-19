@@ -1286,3 +1286,8 @@ p {
     text-align: right;
   }
 }
+
+
+/* Legal modals / cookie notice theme (matches site palette) */
+:root { --lg-surface:#FFFFFF; --lg-bg:#FBF9F5; --lg-ink:#1B2829; --lg-muted:#506162; --lg-primary:#1F5456; --lg-primary-dark:#153E40; --lg-accent:#B86F52; --lg-soft:#E7F1F1; --lg-border:rgba(31,84,86,.18); --lg-display:'Frank Ruhl Libre',Georgia,serif; --lg-body:'Heebo',system-ui,sans-serif; --lg-radius:26px; }
+@media (max-width: 767px) { :root { --lg-mobile-bar: 72px; } }
